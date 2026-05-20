@@ -1,4 +1,4 @@
-import { EquationCard } from './features/equation/EquationCard.tsx';
+import { EquationCard } from './components/EquationCard.tsx';
 import { Footer } from './components/Footer.tsx';
 import { Header } from './components/Header.tsx';
 

@@ -1,7 +1,7 @@
 import { useState } from 'react';
-import type { ParserOutput } from '../../types';
-import { hasError, hasOutput, titleCase } from '../../utils';
-import { parse } from '../../lib/parserFn';
+import type { ParserOutput } from '../types';
+import { hasError, hasOutput, titleCase } from '../utils';
+import { parse } from '../lib/parserFn';
 
 export const EquationCard = () => {
   // hooks
@@ -28,11 +28,8 @@ export const EquationCard = () => {
   const onCalculate = () => {
     setResult(true);
     setRet(parse(text));
-    console.log(parse(text));
     setMore(false);
     setStrLen(100);
-
-    // console.log(parse(text));
   };
 
   const onChange = (event: React.ChangeEvent<HTMLInputElement>) =>
