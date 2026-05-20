@@ -9,7 +9,6 @@ export const EquationCard = () => {
   const [result, setResult] = useState<boolean>(false);
   const [more, setMore] = useState<boolean>(false);
   const [strLen, setStrLen] = useState<number>(100);
-  //
   const [ret, setRet] = useState<ParserOutput | null>(null);
 
   // fn
@@ -35,6 +34,7 @@ export const EquationCard = () => {
 
   const onChange = (event: React.ChangeEvent<HTMLInputElement>) =>
     setText(event.target.value);
+
   return (
     <div className="">
       <div className="card-body">
