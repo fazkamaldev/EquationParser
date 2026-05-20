@@ -18,6 +18,7 @@ export const EquationCard = () => {
     setResult(false);
     setMore(false);
     setStrLen(100);
+    setRet(null);
   };
 
   const onClickShowMore = () => {
