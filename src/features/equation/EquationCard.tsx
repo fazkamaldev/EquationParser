@@ -88,11 +88,13 @@ export const EquationCard = () => {
               <>
                 <h5 className="text-danger">Error:</h5>
                 <p className=" mb-0">
-                  Error: {ret.error?.message.substring(0, strLen)}
+                  <span className="pe-2">
+                    Error: {ret.error?.message.substring(0, strLen)}
+                  </span>
                   <button
                     type="button"
                     onClick={onClickShowMore}
-                    className="btn btn-link p-0 ms-2"
+                    className="btn btn-link p-0 m-0"
                   >
                     <small>{more ? 'Less' : 'More'}</small>
                   </button>

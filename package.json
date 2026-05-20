@@ -10,19 +10,19 @@
     "lint": "eslint .",
     "lint:fix": "eslint . --fix",
     "format": "prettier --write \"src/**/*.{ts,tsx,css}\" \"*.{ts,json,html,md}\"",
-    "test": "node --import tsx ./node_modules/jasmine/bin/jasmine.js --config=jasmine.json"
+    "test": "vitest run",
+    "test:watch": "vitest"
   },
   "dependencies": {
-    "@reduxjs/toolkit": "^2.6.1",
     "bootstrap": "^5.3.5",
     "moo": "^0.5.3",
     "nearley": "^2.20.1",
     "react": "^19.1.0",
-    "react-dom": "^19.1.0",
-    "react-redux": "^9.2.0"
+    "react-dom": "^19.1.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.25.0",
+    "@types/jasmine": "^5.1.7",
     "@types/nearley": "^2.11.5",
     "@types/react": "^19.1.2",
     "@types/react-dom": "^19.1.2",
@@ -31,13 +31,13 @@
     "eslint-config-prettier": "^10.1.2",
     "eslint-plugin-react-hooks": "^5.2.0",
     "eslint-plugin-react-refresh": "^0.4.19",
-    "@types/jasmine": "^5.1.7",
     "globals": "^16.0.0",
     "jasmine": "^5.6.0",
-    "tsx": "^4.19.4",
     "prettier": "^3.5.3",
+    "tsx": "^4.19.4",
     "typescript": "~5.8.3",
     "typescript-eslint": "^8.30.1",
-    "vite": "^6.3.2"
+    "vite": "^6.3.2",
+    "vitest": "^4.1.6"
   }
 }

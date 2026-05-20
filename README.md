@@ -1,49 +1,54 @@
 # Equation Parser
 
-Skeleton app built with Vite, React, TypeScript, Redux Toolkit, Bootstrap, ESLint, and Prettier.
-
-## Stack
-
-- **Vite** — dev server and build tool
-- **React 19** + **TypeScript**
-- **Redux Toolkit** + **react-redux** — state management
-- **Bootstrap 5** — UI components and layout
-- **ESLint** + **Prettier** — linting and formatting
-- **Jasmine** — unit tests (`spec/`)
-
-## Getting started
+## Run the app
 
 ```bash
 npm install
 npm run dev
 ```
 
-Open [http://localhost:5173](http://localhost:5173) in your browser.
+## Run tests
+
+```bash
+npm test
+```
+
+Runs [Vitest](https://vitest.dev/) against specs under `src/` (e.g. `src/lib/parserFn.spec.ts`).
+
+## Stack
+
+- **Vite** — dev server and build tool
+- **React 19** + **TypeScript**
+- **Nearley** + **moo** — parser and lexer
+- **Bootstrap 5** — UI components and layout
+- **ESLint** + **Prettier** — linting and formatting
+- **Vitest** — unit tests
 
 ## Scripts
 
-| Command            | Description                    |
-| ------------------ | ------------------------------ |
-| `npm run dev`      | Start development server       |
-| `npm run build`    | Type-check and production build |
-| `npm run preview`  | Preview production build       |
-| `npm run lint`     | Run ESLint                     |
-| `npm run lint:fix` | Run ESLint with auto-fix       |
-| `npm run format`   | Format code with Prettier      |
-| `npm test`         | Run Jasmine specs              |
+| Command              | Description                     |
+| -------------------- | ------------------------------- |
+| `npm run dev`        | Start development server        |
+| `npm run build`      | Type-check and production build |
+| `npm run preview`    | Preview production build        |
+| `npm run lint`       | Run ESLint                      |
+| `npm run lint:fix`   | Run ESLint with auto-fix        |
+| `npm run format`     | Format code with Prettier       |
+| `npm test`           | Run Vitest specs (once)         |
+| `npm run test:watch` | Run Vitest in watch mode        |
 
 ## Project structure
 
 ```
 src/
-├── features/          # Feature modules (slices + components)
-│   └── counter/       # Example Redux feature
-├── store/             # Redux store and typed hooks
+├── components/        # Header, Footer
+├── features/
+│   └── equation/      # Equation input UI (EquationCard)
+├── lib/               # Lexer, grammar, parser, AST evaluation
+│   ├── lexer.js
+│   ├── grammar.js
+│   ├── parserFn.tsx
+│   └── parserFn.spec.ts
 ├── App.tsx
-├── main.tsx
-└── index.css
+└── main.tsx
 ```
-
-## Next steps
-
-Replace the example counter feature with your equation parser logic under `src/features/`.
