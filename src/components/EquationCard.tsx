@@ -56,6 +56,7 @@ export const EquationCard = () => {
             type="button"
             className="btn btn-primary"
             onClick={onCalculate}
+            disabled={text.length === 0}
           >
             Parse
           </button>
